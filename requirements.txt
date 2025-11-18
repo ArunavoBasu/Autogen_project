@@ -1,0 +1,17 @@
+python-dotenv
+groq
+autogen
+autogen-agentchat
+autogen-core
+autogen-ext
+asyncio
+openai
+autogen-agentchat
+autogen-ext[openai]
+yfinance
+matplotlib
+autogen-ext[langchain]
+langchain_openai
+autogen-ext[web-surfer]
+arxiv
+streamlit
