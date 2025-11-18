@@ -1,1 +1,1 @@
-In this project two agents have been made one agent uses arXiv tool for examining research paper, extracting information from them and another agent summarizes that. Also a streamlit application is made for the UI part.
+### In this project two agents have been made one agent uses arXiv tool for examining research paper, extracting information from them and another agent summarizes that. Also a streamlit application is made for the UI part.
